@@ -12,6 +12,7 @@
 		"types": ["node", "mocha"],
 		"strict": true,
 		"sourceMap": true,
+		"sourceRoot": "../src",
 		"rootDir": "src",
 		"outDir": "dist"
 	},
