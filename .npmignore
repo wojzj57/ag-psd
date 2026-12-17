@@ -1,14 +1,11 @@
 
 /node_modules
-/dist/test
-/dist-es/test
+test/
 /results
 /resources
-/src/test
 /typings
 /coverage
 /coverage-remapped
-/test
 /files
 .gitignore
 .travis.yml
@@ -17,5 +14,4 @@
 /gulpfile.js
 /CLAUDE.md
 /.notes
-/wasm
-/build.mjs
+*.wasm
